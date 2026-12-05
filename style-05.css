@@ -1,0 +1,25 @@
+
+/* V0.8.3 — explicit text/surface pairing; no layout or computation changes. */
+html:root { color-scheme: only light !important; }
+/* Light surfaces: avoid inherited ivory from other laboratories or card themes. */
+main > section:not(.dark):not(#home) :is(h1,h2,h3,h4,h5,h6,p,span,strong,small,b,em,dt,dd,th,td,label,li,output,.num,.caption,.unit-note,.eyebrow,.chapter-rail,.chapter-index,.sub) { color:#000 !important; }
+/* Preserve the approved copper accents on light surfaces. */
+main > section:not(.dark):not(#home) :is(.eyebrow,.chapter-rail,.chapter-index,.sub,.mini-label) { color:#8B3E12 !important; }
+main > section:not(.dark):not(#home) :is(.card,.paper,.el7,.ei-metrics>div,.el-metrics>div,.day-detail>div) { color:#000 !important; }
+main > section:not(.dark):not(#home) :is(.card,.paper,.el7) :is(.num,.unit-note,p,.caption,h3) { color:#000 !important; }
+/* Dark islands within light sections: explicitly restore the correct pair. */
+main > section:not(.dark):not(#home) :is(.energy-card,.ei-live,.signature-flow,.notice,.stage-tag,.timepiece,.stage-readings>div) { background-color:#071F3B !important; color:#FBF2E7 !important; }
+main > section:not(.dark):not(#home) :is(.energy-card,.ei-live,.signature-flow,.notice,.stage-tag,.timepiece,.stage-readings>div) :is(h1,h2,h3,h4,p,span,strong,small,b,em,dt,dd,th,td,label,li,output,.num,.caption,.unit-note,.eyebrow,.sub) { color:#FBF2E7 !important; }
+main > section:not(.dark):not(#home) .card .notice { color:#FBF2E7 !important; }
+/* Dark laboratories: opaque light labels above the changing scene. */
+#spatial .scene :is(.scene-badge,.scene-hint,.scene-compass),#solar .scene :is(.scene-badge,.scene-hint,.scene-compass) { background:#FFF9F2 !important;color:#071F3B !important; }
+main > section.dark :is(.card,.heading) :is(.num,.unit-note,.caption,.sub,h3,p) { color:#FBF2E7 !important; }
+/* Explicit color for the actual fields, not the dark panel surrounding them. */
+main > section:not(#home) :is(input[type=number],input[type=text],select,textarea) { background-color:#FFFAF4 !important;color:#000 !important; -webkit-text-fill-color:#000 !important; }
+/* Active controls retain their paired color. */
+main > section:not(#home) :is(button.active,button.on,button.play-day) :is(span,strong,small,b),main > section:not(#home) .day-presets button:hover :is(span,strong) { color:inherit !important; }
+/* Fix the precise values and notes reported in the latest screenshots, including WebKit text fill. */
+#solar :is(#dailyPV,#coverage,#shadePct,#shadePower,#shadeDay),#solar .card .unit-note,#circuit :is(#formulaValue,#formulaText),#solar .card .eyebrow { color:#000 !important; -webkit-text-fill-color:#000 !important; opacity:1 !important; }
+#solar .card .eyebrow {color:#8B3E12 !important;-webkit-text-fill-color:#8B3E12 !important;}
+/* Keep the foreground visible even in renderers that apply text-fill separately. */
+main > section:not(#home) :is(h1,h2,h3,h4,h5,h6,p,span,strong,small,b,em,dt,dd,th,td,label,li,output,.num,.caption,.unit-note,.eyebrow,.chapter-rail,.chapter-index,.sub) { -webkit-text-fill-color:currentColor !important; }

@@ -1,0 +1,28 @@
+
+/* V0.8.2 — fixed authored palette, including OS dark preference. */
+:root{color-scheme:only light;}
+body{background-color:#FBF2E7;color:#071F3B;}
+main>section:not(#home):not(.dark){background-color:#FBF2E7;color:#071F3B;}
+main>section.dark{background-color:#071F3B;color:#FBF2E7;}
+main>section:not(#home):not(.dark) .heading p{color:#000!important;}
+main>section:not(#home):not(.dark) .chapter-rail,main>section:not(#home):not(.dark) .chapter-index{color:#8B3E12!important;}
+main>section:not(#home):not(.dark) .card:not(.energy-card):not(.inventory-card){background-color:#FFF9F2;color:#071F3B;}
+main>section:not(#home):not(.dark) .card:not(.energy-card) h3{color:#000!important;}
+#energy .inventory-card{background-color:#FBF2E7;color:#000;}
+#energy .inventory-card table,#energy .inventory-card td,#energy .inventory-card th{background-color:#FBF2E7;color:#000!important;}
+#energy .inventory-card .caption{color:#51443A!important;}
+#energy .energy-card{background-color:#071F3B;color:#FBF2E7;}
+#energy .energy-card h3,#energy .energy-card .sub,#energy .energy-card .caption,#energy .energy-card .num,#energy .energy-card .barrow span{color:#FBF2E7!important;}
+#energy .ei .card{background-color:#FFF9F2;color:#071F3B;}
+#energy .ei .card h3,#energy .ei .card p:not(.ei-live p){color:#000!important;}
+#energy .ei-live{background-color:#071F3B;color:#FBF2E7;}
+#energy .ei-live strong,#energy .ei-live span{color:#FBF2E7!important;}
+main>section:not(#home) input[type=number],main>section:not(#home) select{color-scheme:only light;background-color:#FFFAF4;color:#000!important;}
+main>section:not(#home) input[type=number]::placeholder{color:#51443A;opacity:1;}
+main>section:not(#home) ::selection{background:#FFD89A;color:#071F3B;}
+.dark th,.dark .secondary{color:#FBF2E7!important;}
+.dark .card .unit-note{color:#FBF2E7!important;}
+#eiDonut,#eiChart,#eiSocChart,#circuitSvg,#shadeMap,#shadeCurve,#sunPath{background-color:#FFF9F2;}
+#eiDonut text,#eiChart text,#eiSocChart text,#shadeCurve text,#sunPath text,#chart text{fill:#071F3B!important;}
+#elFlow,#elSingle,#batterySvg{background-color:#071F3B;}
+@media print{main>section#report{background-color:white!important;color:#071F3B!important;}}

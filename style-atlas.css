@@ -1,0 +1,15 @@
+
+/* Starlight / Atlas discovery */
+#energy #slAtlas{display:flex;align-items:center;gap:12px;max-width:100%;width:fit-content;position:relative;margin:0 0 24px;box-sizing:border-box;}
+#energy #slAtlasToggle{box-sizing:border-box;flex:0 0 48px;width:48px;height:48px;min-width:48px;min-height:48px;display:grid;place-items:center;padding:0;border:1px solid #FFD89A;border-radius:50%;background:#8B3E12;color:#FFD89A!important;-webkit-text-fill-color:#FFD89A!important;box-shadow:0 3px 14px rgba(7,31,59,.16);cursor:pointer;transition:box-shadow .2s,background .2s;}
+#energy #slAtlasToggle:hover,#energy #slAtlasToggle[aria-expanded="true"]{background:#071F3B;box-shadow:0 0 0 4px rgba(215,123,45,.18),0 0 17px rgba(215,123,45,.28);}
+#energy #slAtlasPanel{background:#071F3B;border:1px solid #D77B2D;border-radius:10px;box-sizing:border-box;padding:14px 18px;max-width:calc(100% - 60px);min-width:0;line-height:1.45;box-shadow:0 5px 16px rgba(7,31,59,.14);animation:slAtlasReveal .24s ease-out both;}
+#energy #slAtlasPanel[hidden]{display:none!important;}
+#energy #slAtlasPanel strong,#energy #slAtlasPanel a,#energy #slAtlasPanel a span{color:#FFD89A!important;-webkit-text-fill-color:#FFD89A!important;}
+#energy #slAtlasPanel strong{display:block;font-size:1rem;font-weight:700;}
+#energy #slAtlasPanel p{color:#FBF2E7!important;-webkit-text-fill-color:#FBF2E7!important;margin:4px 0 6px;font-size:.95rem;line-height:1.45;}
+#energy #slAtlasPanel a{display:inline-flex;align-items:center;gap:6px;min-height:24px;max-width:100%;font-size:.85rem;line-height:1.45;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+#energy #slAtlasToggle:focus-visible,#energy #slAtlasPanel a:focus-visible{outline:3px solid #D77B2D;outline-offset:4px;}
+@keyframes slAtlasReveal{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:480px){#energy #slAtlas{align-items:flex-start;gap:10px;}#energy #slAtlasPanel{max-width:calc(100% - 58px);padding:12px;}#energy #slAtlasPanel a{min-height:44px;}}
+@media(prefers-reduced-motion:reduce){#energy #slAtlasPanel{animation:none;}#energy #slAtlasToggle{transition:none;}}

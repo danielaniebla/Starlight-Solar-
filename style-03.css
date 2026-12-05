@@ -1,0 +1,7 @@
+
+/* V0.8.1: contrast corrections, no geometry or interaction changes */
+#energy .energy-card .sub, #energy .energy-card .unit-note {color:#FBF2E7;}
+#shadeMap rect[fill="#D77B2D"] {fill:#8B3E12;}
+#shadeMap text[fill="white"] {fill:#FFFFFF;}
+.section:not(.dark) .unit-note {color:#000000;}
+.dark .unit-note {color:#FBF2E7;}

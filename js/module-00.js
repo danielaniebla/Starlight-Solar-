@@ -1,0 +1,1 @@
+(()=>{let seen=false;try{seen=sessionStorage.getItem('starlight-motion-seen')==='1'}catch(e){}if(!seen&&(!location.hash||location.hash==='#home')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion-lock')})();
